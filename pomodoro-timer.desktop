@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Pomodoro Timer
+Comment=Anime-style Pomodoro timer for productivity
+Exec=/usr/bin/pomodoro-timer
+Icon=pomodoro-timer
+Terminal=false
+Categories=Utility;Office;
+Keywords=pomodoro;timer;productivity;focus;

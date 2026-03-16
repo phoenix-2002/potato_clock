@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Pomodoro Timer",
+    "welcome": "Welcome to your anime-style Pomodoro timer!"
+  },
+  "timer": {
+    "work": "Work Session",
+    "shortBreak": "Short Break",
+    "longBreak": "Long Break",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset",
+    "skip": "Skip"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "addTask": "Add Task",
+    "urgent": "Urgent",
+    "completed": "Completed",
+    "pomodoroCount": "Pomodoros"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "timerDurations": "Timer Durations",
+    "workDuration": "Work Duration (minutes)",
+    "shortBreakDuration": "Short Break (minutes)",
+    "longBreakDuration": "Long Break (minutes)",
+    "alarm": "Alarm Settings",
+    "enableSound": "Enable Sound",
+    "volume": "Volume",
+    "customSound": "Custom Sound File"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "focusTime": "Focus Time",
+    "completedTasks": "Completed Tasks",
+    "thisWeek": "This Week",
+    "last7Days": "Last 7 Days"
+  },
+  "notifications": {
+    "sessionComplete": "Session Complete!",
+    "nextSession": "Next: {{sessionType}}",
+    "dismiss": "Dismiss",
+    "snooze": "Snooze (5 min)"
+  }
+}

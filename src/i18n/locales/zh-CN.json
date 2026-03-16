@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "番茄时钟",
+    "welcome": "欢迎使用动漫风格番茄时钟！"
+  },
+  "timer": {
+    "work": "工作时段",
+    "shortBreak": "短休息",
+    "longBreak": "长休息",
+    "start": "开始",
+    "pause": "暂停",
+    "resume": "继续",
+    "reset": "重置",
+    "skip": "跳过"
+  },
+  "tasks": {
+    "title": "任务列表",
+    "addTask": "添加任务",
+    "urgent": "紧急",
+    "completed": "已完成",
+    "pomodoroCount": "番茄数"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "timerDurations": "时长设置",
+    "workDuration": "工作时长（分钟）",
+    "shortBreakDuration": "短休息时长（分钟）",
+    "longBreakDuration": "长休息时长（分钟）",
+    "alarm": "提醒设置",
+    "enableSound": "启用声音",
+    "volume": "音量",
+    "customSound": "自定义提示音"
+  },
+  "statistics": {
+    "title": "统计",
+    "focusTime": "专注时间",
+    "completedTasks": "完成任务",
+    "thisWeek": "本周",
+    "last7Days": "最近7天"
+  },
+  "notifications": {
+    "sessionComplete": "时段完成！",
+    "nextSession": "下一个：{{sessionType}}",
+    "dismiss": "关闭",
+    "snooze": "稍后提醒（5分钟）"
+  }
+}
